@@ -138,7 +138,7 @@ for s in sources:
   azaltmak için LLM'e açıkça, sadece verilen context'e dayanması ve
   bilmediğini söylemesi talimatı veriliyor.
 
-## Sunum/Rapor İçin Geliştirme Fikirleri
+##  Geliştirme Fikirleri
 
 Eğer stajda "sağlamlaştır" denirse, eklenebilecek başlıklar:
 - **Değerlendirme (evaluation):** Örnek soru-cevap seti ile retrieval
