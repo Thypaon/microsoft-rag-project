@@ -1,0 +1,18 @@
+Şirket Politikaları - Örnek Döküman
+
+İzin Politikası:
+Çalışanlar yılda 14 iş günü ücretli izin hakkına sahiptir. İzin talepleri
+en az 3 iş günü önceden yöneticiye bildirilmelidir. Kullanılmayan izinler
+bir sonraki yıla en fazla 5 gün olacak şekilde devredilebilir.
+
+Uzaktan Çalışma:
+Çalışanlar haftada en fazla 2 gün uzaktan çalışabilir. Uzaktan çalışma
+günleri Pazartesi günü yöneticiyle paylaşılmalıdır.
+
+Masraf Beyanı:
+İş seyahati masrafları, fişlerle birlikte seyahatten sonraki 15 gün
+içinde muhasebe departmanına iletilmelidir. Onay süreci ortalama 5 iş
+günü sürer.
+
+Bu döküman, RAG projesinin doğru çalışıp çalışmadığını test etmek için
+eklenmiş örnek bir metindir. Silip kendi dökümanlarınızı ekleyebilirsiniz.
